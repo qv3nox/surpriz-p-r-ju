@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>Dhuratat e Vitit të Ri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Mirë se erdhët! Kam përgatitur një ofertë të mrekullueshme për ju! 🎁 Zgjidhni dhuratën tuaj unike, bëni një screenshot dhe përfitoni prej saj! Ky është një mënyrë e shkëlqyer për të gëzuar veten dhe për të shtuar pak gëzim në përditshmëri. Klikoni butonin dhe hapni surprizën tuaj tani! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Dhurata 1</button>
+    <button class="gift-button" onclick="openGift(2)">Dhurata 2</button>
+    <button class="gift-button" onclick="openGift(3)">Dhurata 3</button>
+    <button class="gift-button" onclick="openGift(4)">Dhurata 4</button>
+    <button class="gift-button" onclick="openGift(5)">Dhurata 5</button>
+    <button class="gift-button" onclick="openGift(6)">Dhurata 6</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+<script>
+const gifts = {
+  1: "Ju ka rënë një dhuratë ekskluzive — mundësia për të investuar së bashku me mua dhe për të marrë fitim të dyfishtë! Kjo është surpriza ime e veçantë për ju! ✨",
+  2: "Zbuloni një dhuratë unike — mundësinë për të investuar pa komision! Kjo surprizë e bën investimin tuaj edhe më të leverdishëm! 💎",
+  3: "Keni mundësinë të përfitoni nga dhurata dhe të investoni me 10% zbritje në depozitë! Kjo surprizë do t'ju ndihmojë të rritni kapitalin tuaj! 🚀",
+  4: "Lejojeni veten të shijoni luksin e strategjisë “Milioneri” — një shans për të filluar me depozitë minimale dhe për të arritur fitim maksimal! Suksesi juaj është prioriteti im! 🥇",
+  5: "Ju zgjidhni shumën e investimit, dhe pas vetëm 2 orësh merrni jo vetëm fitim, por edhe një bonus të rastësishëm nga +100 deri në +200 dollarë! 💰",
+  6: "Duke ftuar një mik, siguroni një transaksion pa komision për veten, ndërsa miku juaj merr një bonus prej +20% nga fitimi i tij! Ndani suksesin dhe fitoni së bashku! 🤝"
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+</body>
+</html>
